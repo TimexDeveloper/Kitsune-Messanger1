@@ -68,6 +68,13 @@ npm run dev
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
+### Important Notes
+
+⚠️ **Environment Variables Required for Build:**
+Before running `npm run build` or deploying to Vercel, ensure all required environment variables are set. The build process will fail if `DATABASE_URL`, `NEXTAUTH_SECRET`, or other required variables are missing.
+
+For Vercel deployment, set these variables in your project settings **before** the first build.
+
 ## Deployment to Vercel
 
 ### Step 1: Prepare Your Repository
