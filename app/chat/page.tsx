@@ -4,10 +4,16 @@ import { useSession } from 'next-auth/react'
 import { useEffect, useState } from 'react'
 import { ChatInterface } from '@/components/ChatInterface'
 
+interface User {
+  id: string
+  name: string
+  isGuest?: boolean
+}
+
 export default function ChatPage() {
   const { data: session, status } = useSession()
-  const [users, setUsers] = useState([])
-  const [selectedUser, setSelectedUser] = useState(null)
+  const [users, setUsers] = useState<User[]>([])
+  const [selectedUser, setSelectedUser] = useState<User | null>(null)
 
   useEffect(() => {
     // Fetch users for chat list
@@ -46,7 +52,7 @@ export default function ChatPage() {
             )}
           </div>
           <div className="overflow-y-auto h-full">
-            {users.map((user: any) => (
+            {users.map((user: User) => (
               <div
                 key={user.id}
                 onClick={() => setSelectedUser(user)}
