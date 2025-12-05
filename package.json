@@ -1,0 +1,40 @@
+{
+  "name": "fox-messenger",
+  "version": "1.0.0",
+  "description": "A full-featured web messenger built with Next.js 14",
+  "main": "index.js",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "next": "^14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0",
+    "@next-auth/prisma-adapter": "^1.0.7",
+    "next-auth": "^4.24.0",
+    "prisma": "^5.0.0",
+    "@prisma/client": "^5.0.0",
+    "@vercel/postgres": "^0.5.0",
+    "@vercel/blob": "^0.15.0",
+    "tailwindcss": "^3.3.0",
+    "autoprefixer": "^10.4.0",
+    "postcss": "^8.4.0",
+    "lucide-react": "^0.294.0",
+    "socket.io": "^4.7.0",
+    "socket.io-client": "^4.7.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "typescript": "^5.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^14.0.0"
+  },
+  "keywords": ["messenger", "nextjs", "vercel"],
+  "author": "",
+  "license": "MIT"
+}
